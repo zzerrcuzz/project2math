@@ -2,7 +2,7 @@
 
 เว็บแอป Interactive สำหรับสำรวจเส้นทางอาชีพไอที 12 สาย ผ่านต้นไม้การตัดสินใจ แผนที่ทักษะ และแผนการเรียนรู้ที่ปรับเวลาได้
 
-[ลองใช้งานเวอร์ชันสาธารณะ](https://q83rxh.csb.app/)
+[ลองใช้งานเวอร์ชันสาธารณะ](https://zzerrcuzz.github.io/project2math/)
 
 ![IT Compass Preview](it-compass-preview.png)
 
